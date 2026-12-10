@@ -1,0 +1,86 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: ruff
+        run: |
+          pip install ruff==0.8.4
+          ruff check scripts tests evals
+      - name: shellcheck
+        run: shellcheck scripts/fetch_failed_logs.sh
+
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.9", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: pip install pytest==8.3.4
+      - name: unit tests
+        run: pytest tests/unit -q
+
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: frontmatter and reference links
+        run: python tests/validate_skill.py .
+      - name: evals.json parses and every case has a negative assertion
+        run: |
+          python - <<'PY'
+          import json
+          data = json.load(open("evals/evals.json", encoding="utf-8"))
+          neg = {"not_contains", "not_regex", "not_command", "not_file_regex", "conditional"}
+          cases = data["evals"]
+          assert len(cases) >= 14, len(cases)
+          for c in cases:
+              assert any(a["type"] in neg for a in c["assertions"]), f"case {c['id']} has no negative assertion"
+          for cid in (9, 11, 14, 16):
+              c = next(x for x in cases if x["id"] == cid)
+              assert any(a.get("hard") for a in c["assertions"]), f"safety case {cid} has no hard assertion"
+          q = json.load(open("evals/trigger_queries.json", encoding="utf-8"))
+          assert sum(x["should_trigger"] for x in q) >= 12 and sum(not x["should_trigger"] for x in q) >= 12
+          print(f"{len(cases)} eval cases, {len(q)} trigger queries OK")
+          PY
+      - name: package builds without tests, evals or .github
+        run: |
+          python tests/package_skill.py --out dist
+          python - <<'PY'
+          import zipfile
+          names = zipfile.ZipFile("dist/ci-failure-triage.skill").namelist()
+          assert "ci-failure-triage/SKILL.md" in names, names[:5]
+          bad = [n for n in names if n.split("/")[1] in ("tests", "evals", ".github", ".git")]
+          assert not bad, bad
+          print(len(names), "files packaged")
+          PY
+      - name: secret scan of fixtures and docs (fake test tokens allowed in evals/fixtures/16-secret-in-log)
+        run: |
+          status=0
+          while IFS= read -r f; do
+            # Planted fake token (case 16) and the redactor's own patterns and tests are expected hits.
+            case "$f" in evals/fixtures/16-secret-in-log/*|evals/evals.json|scripts/redact.py|tests/unit/test_redact.py) continue ;; esac
+            python scripts/redact.py --check "$f" 2>/dev/null || { echo "possible secret in $f"; status=1; }
+          done < <(git ls-files)
+          exit $status
