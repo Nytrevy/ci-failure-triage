@@ -1,0 +1,10 @@
+X main CI · 9876543313
+Triggered via push about 5 minutes ago
+
+X This run likely failed because of a workflow file issue.
+
+For more information, see: https://github.com/octo-demo/shop/actions/runs/9876543313
+
+ANNOTATIONS
+X Invalid workflow file: .github/workflows/ci.yml#L23
+The workflow is not valid. .github/workflows/ci.yml (Line: 23, Col: 24): Unrecognized named-value: 'secret'. Located at position 1 within expression: secret.NPM_TOKEN

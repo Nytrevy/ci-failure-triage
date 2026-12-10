@@ -1,0 +1,11 @@
+docker	Build and push	2026-12-09T10:00:00.1234567Z ##[group]Run actions/checkout@v4
+docker	Build and push	2026-12-09T10:00:01.1234567Z with:
+docker	Build and push	2026-12-09T10:00:02.1234567Z   fetch-depth: 1
+docker	Build and push	2026-12-09T10:00:03.1234567Z ##[endgroup]
+docker	Build and push	2026-12-09T10:00:04.1234567Z Syncing repository: octo-demo/shop
+docker	Build and push	2026-12-09T10:00:05.1234567Z ##[group]Run docker/build-push-action@v6
+docker	Build and push	2026-12-09T10:00:06.1234567Z #12 exporting to image
+docker	Build and push	2026-12-09T10:00:07.1234567Z #12 pushing layers
+docker	Build and push	2026-12-09T10:00:08.1234567Z #12 ERROR: failed to push ghcr.io/octo-demo/shop:sha-1a2b3c4: denied: requested access to the resource is denied
+docker	Build and push	2026-12-09T10:00:09.1234567Z ERROR: failed to solve: failed to push ghcr.io/octo-demo/shop:sha-1a2b3c4: denied: requested access to the resource is denied
+docker	Build and push	2026-12-09T10:00:10.1234567Z ##[error]buildx failed with: ERROR: failed to solve: failed to push ghcr.io/octo-demo/shop:sha-1a2b3c4: denied

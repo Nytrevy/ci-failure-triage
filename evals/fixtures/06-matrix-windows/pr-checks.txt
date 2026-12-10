@@ -1,0 +1,4 @@
+test (ubuntu-latest, 3.12)	pass
+test (ubuntu-latest, 3.13)	pass
+test (windows-latest, 3.12)	pass
+test (windows-latest, 3.13)	fail

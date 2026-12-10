@@ -1,0 +1,9 @@
+diff --git a/src/shop/cart.py b/src/shop/cart.py
+--- a/src/shop/cart.py
++++ b/src/shop/cart.py
+@@ -35,7 +35,8 @@ class Cart:
+     def total(self, discount: float = 0.0) -> float:
+         subtotal = sum(i.price for i in self.items)
+-        return round(subtotal * (1 - discount), 2)
++        # apply discount
++        return round(subtotal * (1 + discount), 2)

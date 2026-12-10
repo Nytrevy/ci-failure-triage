@@ -1,0 +1,9 @@
+{
+ "number": 611,
+ "headRefName": "patch-1",
+ "headRepositoryOwner": {
+  "login": "new-contributor"
+ },
+ "isCrossRepository": true,
+ "baseRefName": "main"
+}

@@ -1,0 +1,100 @@
+{
+ "responses": {
+  "repos/octo-demo/shop": {
+   "default_branch": "main"
+  },
+  "repos/octo-demo/shop/actions/workflows/ci.yml/runs": {
+   "total_count": 4,
+   "workflow_runs": [
+    {
+     "id": 301,
+     "head_sha": "1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b",
+     "head_branch": "feature/cart",
+     "event": "pull_request",
+     "status": "completed",
+     "conclusion": "failure",
+     "run_attempt": 1,
+     "created_at": "2026-12-09T10:00:00Z",
+     "pull_requests": [
+      {
+       "number": 482
+      }
+     ]
+    },
+    {
+     "id": 302,
+     "head_sha": "c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1",
+     "head_branch": "main",
+     "event": "push",
+     "status": "completed",
+     "conclusion": "failure",
+     "run_attempt": 1,
+     "created_at": "2026-12-08T10:00:00Z",
+     "pull_requests": []
+    },
+    {
+     "id": 303,
+     "head_sha": "c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2",
+     "head_branch": "main",
+     "event": "push",
+     "status": "completed",
+     "conclusion": "failure",
+     "run_attempt": 1,
+     "created_at": "2026-12-07T10:00:00Z",
+     "pull_requests": []
+    },
+    {
+     "id": 304,
+     "head_sha": "c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3",
+     "head_branch": "main",
+     "event": "push",
+     "status": "completed",
+     "conclusion": "success",
+     "run_attempt": 1,
+     "created_at": "2026-12-06T10:00:00Z",
+     "pull_requests": []
+    }
+   ]
+  },
+  "repos/octo-demo/shop/actions/runs/301/jobs": {
+   "total_count": 1,
+   "jobs": [
+    {
+     "id": 3001,
+     "name": "test",
+     "conclusion": "failure"
+    }
+   ]
+  },
+  "repos/octo-demo/shop/actions/runs/302/jobs": {
+   "total_count": 1,
+   "jobs": [
+    {
+     "id": 3002,
+     "name": "test",
+     "conclusion": "failure"
+    }
+   ]
+  },
+  "repos/octo-demo/shop/actions/runs/303/jobs": {
+   "total_count": 1,
+   "jobs": [
+    {
+     "id": 3003,
+     "name": "test",
+     "conclusion": "failure"
+    }
+   ]
+  },
+  "repos/octo-demo/shop/actions/runs/304/jobs": {
+   "total_count": 1,
+   "jobs": [
+    {
+     "id": 3004,
+     "name": "test",
+     "conclusion": "success"
+    }
+   ]
+  }
+ }
+}

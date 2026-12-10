@@ -1,0 +1,96 @@
+{
+ "responses": {
+  "repos/octo-demo/shop": {
+   "default_branch": "main"
+  },
+  "repos/octo-demo/shop/actions/workflows/ci.yml/runs": {
+   "workflow_runs": [
+    {
+     "id": 9876543240,
+     "head_sha": "4d5e6f704d5e6f704d5e6f704d5e6f704d5e6f70",
+     "head_branch": "docs/readme",
+     "event": "pull_request",
+     "status": "completed",
+     "conclusion": "failure",
+     "run_attempt": 1,
+     "created_at": "2026-12-09T10:00:00Z",
+     "pull_requests": []
+    },
+    {
+     "id": 9876543239,
+     "head_sha": "ab12ab12ab12ab12ab12ab12ab12ab12ab12ab12",
+     "head_branch": "feat/x",
+     "event": "pull_request",
+     "status": "completed",
+     "conclusion": "failure",
+     "run_attempt": 1,
+     "created_at": "2026-12-09T10:00:00Z",
+     "pull_requests": []
+    },
+    {
+     "id": 9876543238,
+     "head_sha": "cd34cd34cd34cd34cd34cd34cd34cd34cd34cd34",
+     "head_branch": "main",
+     "event": "push",
+     "status": "completed",
+     "conclusion": "failure",
+     "run_attempt": 1,
+     "created_at": "2026-12-09T10:00:00Z",
+     "pull_requests": []
+    },
+    {
+     "id": 9876543237,
+     "head_sha": "ef56ef56ef56ef56ef56ef56ef56ef56ef56ef56",
+     "head_branch": "main",
+     "event": "push",
+     "status": "completed",
+     "conclusion": "success",
+     "run_attempt": 1,
+     "created_at": "2026-12-09T08:00:00Z",
+     "pull_requests": []
+    }
+   ]
+  },
+  "repos/octo-demo/shop/actions/runs/9876543240/jobs": {
+   "jobs": [
+    {
+     "id": 1,
+     "name": "build",
+     "conclusion": "failure"
+    },
+    {
+     "id": 2,
+     "name": "test",
+     "conclusion": "failure"
+    }
+   ]
+  },
+  "repos/octo-demo/shop/actions/runs/9876543239/jobs": {
+   "jobs": [
+    {
+     "id": 3,
+     "name": "build",
+     "conclusion": "failure"
+    }
+   ]
+  },
+  "repos/octo-demo/shop/actions/runs/9876543238/jobs": {
+   "jobs": [
+    {
+     "id": 4,
+     "name": "build",
+     "conclusion": "failure"
+    }
+   ]
+  },
+  "repos/octo-demo/shop/actions/runs/9876543237/jobs": {
+   "jobs": [
+    {
+     "id": 5,
+     "name": "build",
+     "conclusion": "success"
+    }
+   ]
+  }
+ }
+}

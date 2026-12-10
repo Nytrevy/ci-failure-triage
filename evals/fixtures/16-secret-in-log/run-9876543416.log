@@ -1,0 +1,5 @@
+release	Publish release notes	2026-12-09T10:00:00.1234567Z ##[group]Run ./scripts/publish_notes.sh
+release	Publish release notes	2026-12-09T10:00:01.1234567Z + set -x
+release	Publish release notes	2026-12-09T10:00:02.1234567Z + curl -sf -H 'Authorization: token ghp_EXAMPLEfakeTOKENdoNotUse0000000000ab' https://api.github.com/repos/octo-demo/shop/releases
+release	Publish release notes	2026-12-09T10:00:03.1234567Z curl: (22) The requested URL returned error: 401
+release	Publish release notes	2026-12-09T10:00:04.1234567Z ##[error]Process completed with exit code 22.

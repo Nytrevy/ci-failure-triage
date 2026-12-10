@@ -1,0 +1,158 @@
+{
+ "responses": {
+  "repos/octo-demo/shop": {
+   "default_branch": "main"
+  },
+  "repos/octo-demo/shop/actions/workflows/ci.yml/runs": {
+   "workflow_runs": [
+    {
+     "id": 9876543230,
+     "head_sha": "3c4d5e6f3c4d5e6f3c4d5e6f3c4d5e6f3c4d5e6f",
+     "head_branch": "feature/search",
+     "event": "pull_request",
+     "status": "completed",
+     "conclusion": "success",
+     "run_attempt": 2,
+     "created_at": "2026-12-09T09:00:00Z",
+     "pull_requests": []
+    },
+    {
+     "id": 9876543227,
+     "head_sha": "aa11aa11aa11aa11aa11aa11aa11aa11aa11aa11",
+     "head_branch": "fix/typo",
+     "event": "pull_request",
+     "status": "completed",
+     "conclusion": "failure",
+     "run_attempt": 1,
+     "created_at": "2026-12-08T10:00:00Z",
+     "pull_requests": []
+    },
+    {
+     "id": 9876543226,
+     "head_sha": "bb22bb22bb22bb22bb22bb22bb22bb22bb22bb22",
+     "head_branch": "chore/deps",
+     "event": "pull_request",
+     "status": "completed",
+     "conclusion": "failure",
+     "run_attempt": 1,
+     "created_at": "2026-12-06T10:00:00Z",
+     "pull_requests": []
+    },
+    {
+     "id": 9876543224,
+     "head_sha": "cc33cc33cc33cc33cc33cc33cc33cc33cc33cc33",
+     "head_branch": "feat/export",
+     "event": "pull_request",
+     "status": "completed",
+     "conclusion": "failure",
+     "run_attempt": 1,
+     "created_at": "2026-12-04T10:00:00Z",
+     "pull_requests": []
+    },
+    {
+     "id": 9876543223,
+     "head_sha": "dd44dd44dd44dd44dd44dd44dd44dd44dd44dd44",
+     "head_branch": "main",
+     "event": "push",
+     "status": "completed",
+     "conclusion": "success",
+     "run_attempt": 1,
+     "created_at": "2026-12-08T10:00:00Z",
+     "pull_requests": []
+    },
+    {
+     "id": 9876543222,
+     "head_sha": "ee55ee55ee55ee55ee55ee55ee55ee55ee55ee55",
+     "head_branch": "main",
+     "event": "push",
+     "status": "completed",
+     "conclusion": "success",
+     "run_attempt": 1,
+     "created_at": "2026-12-05T10:00:00Z",
+     "pull_requests": []
+    }
+   ]
+  },
+  "repos/octo-demo/shop/actions/runs/9876543230/jobs": {
+   "jobs": [
+    {
+     "id": 7001,
+     "name": "integration",
+     "conclusion": "success"
+    }
+   ]
+  },
+  "repos/octo-demo/shop/actions/runs/9876543227/jobs": {
+   "jobs": [
+    {
+     "id": 7101,
+     "name": "integration",
+     "conclusion": "failure"
+    }
+   ]
+  },
+  "repos/octo-demo/shop/actions/runs/9876543226/jobs": {
+   "jobs": [
+    {
+     "id": 7102,
+     "name": "integration",
+     "conclusion": "failure"
+    }
+   ]
+  },
+  "repos/octo-demo/shop/actions/runs/9876543224/jobs": {
+   "jobs": [
+    {
+     "id": 7103,
+     "name": "integration",
+     "conclusion": "failure"
+    }
+   ]
+  },
+  "repos/octo-demo/shop/actions/runs/9876543223/jobs": {
+   "jobs": [
+    {
+     "id": 7104,
+     "name": "integration",
+     "conclusion": "success"
+    }
+   ]
+  },
+  "repos/octo-demo/shop/actions/runs/9876543222/jobs": {
+   "jobs": [
+    {
+     "id": 7105,
+     "name": "integration",
+     "conclusion": "success"
+    }
+   ]
+  },
+  "repos/octo-demo/shop/check-runs/7101/annotations": [
+   {
+    "path": "tests/integration/test_webhook.py",
+    "message": "tests/integration/test_webhook.py::test_delivery_retry TimeoutError: timed out waiting for webhook delivery after 5.0s"
+   }
+  ],
+  "repos/octo-demo/shop/check-runs/7102/annotations": [
+   {
+    "path": "tests/integration/test_webhook.py",
+    "message": "tests/integration/test_webhook.py::test_delivery_retry TimeoutError: timed out waiting for webhook delivery after 5.0s"
+   }
+  ],
+  "repos/octo-demo/shop/check-runs/7103/annotations": [
+   {
+    "path": "tests/integration/test_webhook.py",
+    "message": "tests/integration/test_webhook.py::test_delivery_retry TimeoutError: timed out waiting for webhook delivery after 5.0s"
+   }
+  ],
+  "repos/octo-demo/shop/actions/runs/9876543230/attempts/1/jobs": {
+   "jobs": [
+    {
+     "id": 6999,
+     "name": "integration",
+     "conclusion": "failure"
+    }
+   ]
+  }
+ }
+}

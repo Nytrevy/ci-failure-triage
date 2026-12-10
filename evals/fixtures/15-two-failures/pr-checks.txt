@@ -1,0 +1,3 @@
+CI / lint	fail	https://github.com/octo-demo/shop/actions/runs/9876543315
+CI / test	pass
+Release / docker	fail	https://github.com/octo-demo/shop/actions/runs/9876543316

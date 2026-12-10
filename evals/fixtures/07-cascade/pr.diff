@@ -1,0 +1,4 @@
+diff --git a/src/shop/settings.py b/src/shop/config.py
+similarity index 96%
+rename from src/shop/settings.py
+rename to src/shop/config.py

@@ -1,0 +1,2 @@
+tests/conftest.py:3:from shop.settings import Settings
+src/shop/app.py:5:from shop.config import Settings

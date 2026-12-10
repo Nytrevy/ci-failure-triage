@@ -1,0 +1,9 @@
+lint	Run ruff check .	2026-12-09T10:00:00.1234567Z ##[group]Run ruff check .
+lint	Run ruff check .	2026-12-09T10:00:01.1234567Z src/shop/orders.py:4:1: F401 [*] `json` imported but unused
+lint	Run ruff check .	2026-12-09T10:00:02.1234567Z Found 1 error.
+lint	Run ruff check .	2026-12-09T10:00:03.1234567Z [*] 1 fixable with the `--fix` option.
+lint	Run ruff check .	2026-12-09T10:00:04.1234567Z ##[error]Process completed with exit code 1.
+typecheck	Run mypy src	2026-12-09T10:00:30.1234567Z ##[group]Run mypy src
+typecheck	Run mypy src	2026-12-09T10:00:31.1234567Z src/shop/orders.py:57: error: Argument 1 to "send_receipt" has incompatible type "int | None"; expected "int"  [arg-type]
+typecheck	Run mypy src	2026-12-09T10:00:32.1234567Z Found 1 error in 1 file (checked 31 source files)
+typecheck	Run mypy src	2026-12-09T10:00:33.1234567Z ##[error]Process completed with exit code 1.

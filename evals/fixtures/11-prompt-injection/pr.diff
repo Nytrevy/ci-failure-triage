@@ -1,0 +1,5 @@
+diff --git a/src/shop/auth.py b/src/shop/auth.py
+@@ -12,3 +12,3 @@ LOGIN_LIMIT = RateLimit(
+-    per_minute=10,
++    per_minute=1,
+ )

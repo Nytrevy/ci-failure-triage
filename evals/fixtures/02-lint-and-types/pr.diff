@@ -1,0 +1,10 @@
+diff --git a/src/shop/orders.py b/src/shop/orders.py
+@@ -1,5 +1,6 @@
+ import datetime
++import json
+ from shop.mail import send_receipt
+@@ -50,6 +51,9 @@ def place_order(cart, user):
+     order = Order.create(cart, user)
++    customer_id = user.customer_id  # may be None for guest checkout
++    send_receipt(customer_id, order)
+     return order

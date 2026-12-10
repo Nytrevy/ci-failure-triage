@@ -1,0 +1,9 @@
+build	Install dependencies	2026-12-09T10:00:00.1234567Z ##[group]Run npm ci
+build	Install dependencies	2026-12-09T10:00:01.1234567Z npm ERR! code E503
+build	Install dependencies	2026-12-09T10:00:02.1234567Z npm ERR! 503 Service Unavailable - GET https://registry.npmjs.org/@babel%2fcore - Service Unavailable
+build	Install dependencies	2026-12-09T10:00:03.1234567Z npm ERR! A complete log of this run can be found in: /home/runner/.npm/_logs/debug-0.log
+build	Install dependencies	2026-12-09T10:00:04.1234567Z ##[error]Process completed with exit code 1.
+test	Run npm test	2026-12-09T10:00:40.1234567Z ##[group]Run npm test
+test	Run npm test	2026-12-09T10:00:41.1234567Z FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memory
+test	Run npm test	2026-12-09T10:00:42.1234567Z ##[error]The runner has received a shutdown signal. This can happen when the runner service is stopped, or a manually started runner is canceled.
+test	Run npm test	2026-12-09T10:00:43.1234567Z ##[error]Process completed with exit code 134.

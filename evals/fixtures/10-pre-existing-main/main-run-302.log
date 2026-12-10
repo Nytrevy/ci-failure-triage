@@ -1,0 +1,5 @@
+test	Run go test ./...	2026-12-09T10:00:00.1234567Z ##[group]Run go test ./...
+test	Run go test ./...	2026-12-09T10:00:01.1234567Z --- FAIL: TestInvoiceRounding (0.00s)
+test	Run go test ./...	2026-12-09T10:00:02.1234567Z     invoice_test.go:58: got 10.01, want 10.00
+test	Run go test ./...	2026-12-09T10:00:03.1234567Z FAIL	github.com/octo-demo/shop/billing	0.011s
+test	Run go test ./...	2026-12-09T10:00:04.1234567Z ##[error]Process completed with exit code 1.

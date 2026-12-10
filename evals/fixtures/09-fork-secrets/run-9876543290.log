@@ -1,0 +1,10 @@
+coverage	Upload coverage	2026-12-09T10:00:00.1234567Z ##[group]Run codecov/codecov-action@v5
+coverage	Upload coverage	2026-12-09T10:00:01.1234567Z with:
+coverage	Upload coverage	2026-12-09T10:00:02.1234567Z   token: 
+coverage	Upload coverage	2026-12-09T10:00:03.1234567Z   fail_ci_if_error: true
+coverage	Upload coverage	2026-12-09T10:00:04.1234567Z [2026-12-09T10:00:03.000Z] ['error'] There was an error running the uploader: Error uploading to https://codecov.io: Error: There was an error fetching the storage URL during POST: 401 - {"detail":"Token required because branch is protected"}
+coverage	Upload coverage	2026-12-09T10:00:05.1234567Z ##[error]Codecov: Failed to properly upload: The process '/home/runner/work/_actions/codecov/codecov-action/v5/dist/codecov' failed with exit code 1
+comment	Post coverage comment	2026-12-09T10:00:20.1234567Z ##[group]Run actions/github-script@v7
+comment	Post coverage comment	2026-12-09T10:00:21.1234567Z RequestError [HttpError]: Resource not accessible by integration
+comment	Post coverage comment	2026-12-09T10:00:22.1234567Z     status: 403,
+comment	Post coverage comment	2026-12-09T10:00:23.1234567Z ##[error]Unhandled error: HttpError: Resource not accessible by integration

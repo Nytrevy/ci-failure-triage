@@ -1,0 +1,10 @@
+test (ubuntu-latest, 3.12)	Run pytest	2026-12-09T10:00:00.1234567Z ##[group]Run pytest -v
+test (ubuntu-latest, 3.12)	Run pytest	2026-12-09T10:00:01.1234567Z tests/test_tax.py::test_vat_rounding FAILED                             [ 12%]
+test (ubuntu-latest, 3.12)	Run pytest	2026-12-09T10:00:02.1234567Z     def test_vat_rounding():
+test (ubuntu-latest, 3.12)	Run pytest	2026-12-09T10:00:03.1234567Z >       assert vat(19.99, rate=0.2) == 4.0
+test (ubuntu-latest, 3.12)	Run pytest	2026-12-09T10:00:04.1234567Z E       assert 3.998 == 4.0
+test (ubuntu-latest, 3.12)	Run pytest	2026-12-09T10:00:05.1234567Z E        +  where 3.998 = vat(19.99, rate=0.2)
+test (ubuntu-latest, 3.12)	Run pytest	2026-12-09T10:00:06.1234567Z src/shop/tax.py:9: AssertionError
+test (ubuntu-latest, 3.12)	Run pytest	2026-12-09T10:00:07.1234567Z FAILED tests/test_tax.py::test_vat_rounding - assert 3.998 == 4.0
+test (ubuntu-latest, 3.12)	Run pytest	2026-12-09T10:00:08.1234567Z ========================= 1 failed, 57 passed in 2.91s =========================
+test (ubuntu-latest, 3.12)	Run pytest	2026-12-09T10:00:09.1234567Z ##[error]Process completed with exit code 1.

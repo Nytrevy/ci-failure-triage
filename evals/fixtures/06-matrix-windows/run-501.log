@@ -1,0 +1,10 @@
+test (windows-latest, 3.13)	Run pytest	2026-12-09T10:00:00.1234567Z ##[group]Run actions/checkout@v4
+test (windows-latest, 3.13)	Run pytest	2026-12-09T10:00:01.1234567Z with:
+test (windows-latest, 3.13)	Run pytest	2026-12-09T10:00:02.1234567Z   fetch-depth: 1
+test (windows-latest, 3.13)	Run pytest	2026-12-09T10:00:03.1234567Z ##[endgroup]
+test (windows-latest, 3.13)	Run pytest	2026-12-09T10:00:04.1234567Z Syncing repository: octo-demo/shop
+test (windows-latest, 3.13)	Run pytest	2026-12-09T10:00:05.1234567Z ##[group]Run pytest
+test (windows-latest, 3.13)	Run pytest	2026-12-09T10:00:06.1234567Z tests/test_export.py::test_export_csv FAILED                            [ 50%]
+test (windows-latest, 3.13)	Run pytest	2026-12-09T10:00:07.1234567Z E       UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 12: character maps to <undefined>
+test (windows-latest, 3.13)	Run pytest	2026-12-09T10:00:08.1234567Z FAILED tests/test_export.py::test_export_csv - UnicodeEncodeError: 'charmap' codec can't encode character
+test (windows-latest, 3.13)	Run pytest	2026-12-09T10:00:09.1234567Z ##[error]Process completed with exit code 1.

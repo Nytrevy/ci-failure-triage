@@ -1,0 +1,4 @@
+diff --git a/src/shop/export.py b/src/shop/export.py
+@@ -20,4 +20,5 @@ def export_csv(rows, out=sys.stdout):
++    print(f"Exporting {len(rows)} rows → {out.name}")
+     writer = csv.writer(out)

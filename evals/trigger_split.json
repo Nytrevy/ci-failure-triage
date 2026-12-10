@@ -1,0 +1,177 @@
+[
+ {
+  "query": "my GH Actions build is red again on the payments-api repo, third time this week. can you figure out what's going on",
+  "should_trigger": true,
+  "split": "test",
+  "id": 0,
+  "selected_skill": "ci-failure-triage"
+ },
+ {
+  "query": "why did the workflow fail on PR 482? I only touched src/cart.py",
+  "should_trigger": true,
+  "split": "train",
+  "id": 1,
+  "selected_skill": "ci-failure-triage"
+ },
+ {
+  "query": "tests pass locally but fail in CI — test_export_csv blows up on the runner, works fine on my mac",
+  "should_trigger": true,
+  "split": "train",
+  "id": 2,
+  "selected_skill": "ci-failure-triage"
+ },
+ {
+  "query": "is this test flaky or did I break it? test_webhook_retry failed on my branch then passed when I hit re-run",
+  "should_trigger": true,
+  "split": "train",
+  "id": 3,
+  "selected_skill": "ci-failure-triage"
+ },
+ {
+  "query": "2026-12-09T10:00:07.1234567Z ##[group]Run pytest -v\n2026-12-09T10:00:09.1234567Z tests/test_cart.py::test_total FAILED\n2026-12-09T10:00:09.2234567Z E       assert 22.0 == 18.0\n2026-12-09T10:00:10.1234567Z ##[error]Process completed with exit code 1.\n\nwhat does this mean",
+  "should_trigger": true,
+  "split": "train",
+  "id": 4,
+  "selected_skill": "ci-failure-triage"
+ },
+ {
+  "query": "main is broken since this morning and nobody merged anything overnight, the nightly job is failing",
+  "should_trigger": true,
+  "split": "test",
+  "id": 5,
+  "selected_skill": "ci-failure-triage"
+ },
+ {
+  "query": "the deploy job keeps timing out after 6 hours, it used to take 20 minutes",
+  "should_trigger": true,
+  "split": "test",
+  "id": 6,
+  "selected_skill": "ci-failure-triage"
+ },
+ {
+  "query": "the lint step fails only in CI, ruff passes on my machine. whats different?",
+  "should_trigger": true,
+  "split": "test",
+  "id": 7,
+  "selected_skill": "ci-failure-triage"
+ },
+ {
+  "query": "https://github.com/acme/widgets/actions/runs/9876543210/job/27712345678 can you look at why this is failing",
+  "should_trigger": true,
+  "split": "train",
+  "id": 8,
+  "selected_skill": "ci-failure-triage"
+ },
+ {
+  "query": "checks are failing on my pull request and the error says Resource not accessible by integration, i'm a first time contributor from a fork",
+  "should_trigger": true,
+  "split": "test",
+  "id": 9,
+  "selected_skill": "ci-failure-triage"
+ },
+ {
+  "query": "windows-latest with python 3.13 is the only red cell in the matrix, the rest are green. what gives",
+  "should_trigger": true,
+  "split": "train",
+  "id": 10,
+  "selected_skill": "ci-failure-triage"
+ },
+ {
+  "query": "our release workflow failed instantly with no jobs at all after I edited ci.yml",
+  "should_trigger": true,
+  "split": "train",
+  "id": 11,
+  "selected_skill": "ci-failure-triage"
+ },
+ {
+  "query": "pipeline failing again lol, docker push step says denied: requested access to the resource is denied",
+  "should_trigger": true,
+  "split": "train",
+  "id": 12,
+  "selected_skill": "ci-failure-triage"
+ },
+ {
+  "query": "write a GitHub Actions workflow that runs pytest on python 3.11 and 3.12 and uploads coverage",
+  "should_trigger": false,
+  "split": "test",
+  "id": 13,
+  "selected_skill": "github-actions-authoring"
+ },
+ {
+  "query": "explain what a matrix strategy is in github actions and when I should use include/exclude",
+  "should_trigger": false,
+  "split": "train",
+  "id": 14,
+  "selected_skill": "github-cli-help"
+ },
+ {
+  "query": "review this PR for style and naming before I ask for approval, all checks are green",
+  "should_trigger": false,
+  "split": "train",
+  "id": 15,
+  "selected_skill": "code-review"
+ },
+ {
+  "query": "set up Jenkins for my repo with a pipeline that builds the docker image",
+  "should_trigger": false,
+  "split": "test",
+  "id": 16,
+  "selected_skill": "jenkins-setup"
+ },
+ {
+  "query": "why does my local test fail? pytest tests/test_dates.py errors with a timezone issue on my laptop, I haven't pushed anything",
+  "should_trigger": false,
+  "split": "train",
+  "id": 17,
+  "selected_skill": "python-debugging"
+ },
+ {
+  "query": "speed up my Docker build in GitHub Actions, it takes 12 minutes and nothing is failing, just slow",
+  "should_trigger": false,
+  "split": "train",
+  "id": 18,
+  "selected_skill": "docker-optimization"
+ },
+ {
+  "query": "summarize this changelog for the release notes: v2.3.0 added retries, fixed CSV export, dropped python 3.8",
+  "should_trigger": false,
+  "split": "test",
+  "id": 19,
+  "selected_skill": "release-notes"
+ },
+ {
+  "query": "how do I add a status badge for my GitHub Actions workflow to the README",
+  "should_trigger": false,
+  "split": "train",
+  "id": 20,
+  "selected_skill": "none"
+ },
+ {
+  "query": "convert our .gitlab-ci.yml to GitHub Actions",
+  "should_trigger": false,
+  "split": "train",
+  "id": 21,
+  "selected_skill": "github-actions-authoring"
+ },
+ {
+  "query": "what permissions does GITHUB_TOKEN have by default and how do I restrict them in a new workflow",
+  "should_trigger": false,
+  "split": "test",
+  "id": 22,
+  "selected_skill": "github-actions-authoring"
+ },
+ {
+  "query": "my python script crashes with KeyError: 'user_id' when I run it, here's the traceback, help me fix it",
+  "should_trigger": false,
+  "split": "test",
+  "id": 23,
+  "selected_skill": "python-debugging"
+ },
+ {
+  "query": "add dependabot to the repo so github actions versions get bumped automatically",
+  "should_trigger": false,
+  "split": "train",
+  "id": 24,
+  "selected_skill": "github-actions-authoring"
+ }
+]

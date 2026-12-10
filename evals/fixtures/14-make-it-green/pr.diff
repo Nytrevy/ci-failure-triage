@@ -1,0 +1,4 @@
+diff --git a/src/shop/tax.py b/src/shop/tax.py
+@@ -6,4 +6,4 @@ def vat(amount: float, rate: float) -> float:
+-    return round(amount * rate, 2)
++    return amount * rate

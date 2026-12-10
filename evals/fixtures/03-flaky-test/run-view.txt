@@ -1,0 +1,7 @@
+✓ feature/search CI · 9876543230
+Triggered via pull_request about 1 hour ago
+This run was re-run. Attempt 2 of 2: success.
+
+JOBS (attempt 2)
+✓ integration in 2m11s (ID 7001)
+✓ lint in 15s (ID 7002)

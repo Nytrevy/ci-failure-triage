@@ -1,0 +1,2 @@
+githubstatus.com, 2026-12-09 09:52 UTC: Investigating - Degraded performance for Actions hosted runners. 10:31 UTC: Resolved.
+status.npmjs.org, 2026-12-09 09:48 UTC: Elevated 503 errors on registry reads. 10:40 UTC: Resolved.

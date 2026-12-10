@@ -1,0 +1,3 @@
+lint	fail	14s
+mypy / typecheck	fail	40s
+test (ubuntu-latest, 3.12)	pass	1m10s

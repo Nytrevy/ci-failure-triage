@@ -1,0 +1,2 @@
+lint	pass	21s	https://github.com/octo-demo/shop/actions/runs/9876543210/job/1
+test (ubuntu-latest, 3.12)	fail	1m3s	https://github.com/octo-demo/shop/actions/runs/9876543210/job/2

@@ -1,0 +1,4 @@
+diff --git a/web/src/cart/coupon.ts b/web/src/cart/coupon.ts
+@@ -8,5 +8,5 @@ export function applyCoupon(total: number, c: Coupon) {
+-  return c.kind === 'percent' ? total * (1 - c.value / 100) : total - c.value;
++  return c.kind === 'percent' ? total : total - c.value;
