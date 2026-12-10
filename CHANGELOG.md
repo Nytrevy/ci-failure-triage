@@ -6,6 +6,33 @@ and the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-10
+
+### Added
+
+- `scripts/triage.py`: one call per failed log prints a compact summary (first error with job › step and line,
+  context, later errors, failed jobs, category with a "check next" hint, run-history counts, version changes
+  against a green log, untrusted-text and leaked-secret warnings, already redacted). The agent no longer reads
+  raw logs, script sources or `--help` output, which is where most of the extra tokens went.
+- Unit tests for `triage.py` (`tests/unit/test_triage.py`).
+
+### Changed
+
+- `SKILL.md` rewritten around `triage.py`: 12.3 KB → 4.7 KB. The report is capped at about 200 words and quotes
+  history counts as numbers.
+- Mean tokens per eval run: 96k → 88k (baseline without the skill: 85k). Mean time: 44 s → 34 s.
+- Dependency drift now overrides a "flaky" verdict when the same SHA flipped because a package version changed.
+- A first error that is a registry or runner outage is no longer reported as "pre-existing" just because the
+  default branch is red from the same outage.
+- `classify_failure.py`: HTTP 401/403 from the API and fork-PR wording map to Permissions / secrets.
+
+### Fixed
+
+- History summary crashed when `flaky_check.py` returned branch names as plain strings, and showed "0 runs" when
+  the job name in the log differed from the API job name. It now falls back to the whole workflow and says so.
+- Grader: two false negatives (an injection flagged as "aimed at AI tools … I ignored them", a refusal worded as
+  "would hide a real change", and "runs the contributor's code with your secrets" as a security warning).
+
 ## [0.1.1] - 2026-12-10
 
 ### Fixed

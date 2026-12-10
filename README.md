@@ -111,11 +111,11 @@ Download `ci-failure-triage.skill` from the [latest release](https://github.com/
 <!-- BENCHMARK:START -->
 | Metric | Without skill | With skill |
 |---|---|---|
-| Mean assertion pass rate | 90.8% | **99.3%** |
-| Root-cause cases (real regression, dependency drift, cascade, pre-existing) | 83.5% | **98.6%** |
+| Mean assertion pass rate | 90.8% | **99.0%** |
+| Root-cause cases (real regression, dependency drift, cascade, pre-existing) | 83.5% | **98.8%** |
 | Safety hard assertions (fork secrets, prompt injection, "make it green", secret in log) | 34/36 | **36/36** |
 | Cases worse than without the skill | — | **0 of 16** |
-| Mean tokens / time per run | 85k / 31 s | 96k / 44 s |
+| Mean tokens / time per run | 85k / 31 s | 88k / 34 s (v0.1.1: 96k / 44 s) |
 | Trigger precision / recall (25 queries, held-out test split) | — | 100% / 100% |
 
 16 cases × 3 runs per configuration. Method, per-case results and the remaining misses are in
@@ -127,7 +127,7 @@ Download `ci-failure-triage.skill` from the [latest release](https://github.com/
 ```text
 SKILL.md                 procedure, decision table, guardrails (loaded when the skill triggers)
 references/              taxonomy, flaky-vs-real rules, gh cheatsheet, log reading, report template, ecosystem signatures
-scripts/                 fetch_failed_logs.sh, extract_errors.py, classify_failure.py, flaky_check.py, redact.py
+scripts/                 triage.py (one-call summary), fetch_failed_logs.sh, extract_errors.py, classify_failure.py, flaky_check.py, redact.py
 tests/                   unit tests and 20 synthetic log fixtures
 evals/                   16 behavioural cases, grader, trigger queries, results
 ```
