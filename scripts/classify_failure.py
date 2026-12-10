@@ -93,7 +93,8 @@ CATEGORIES = [
         (3, r"Resource not accessible by integration|Bad credentials|Input required and not supplied: \S*(?:token|key|secret)|"
             r"Permission to .+ denied to github-actions\[bot\]|Unable to locate credentials|"
             r"Credentials could not be loaded|secrets? .*(?:is not set|is empty|not available|missing)"),
-        (2, r"HttpError: 403|403 Forbidden|\bpermissions?:|pull requests? from forks?|"
+        (2, r"HttpError: 40[13]|40[13] (?:Forbidden|Unauthorized)|returned error: 40[13]\b|\bpermissions?:|"
+            r"pull requests? from forks?|"
             r"(?i:(?:token|secret) (?:is )?(?:empty|blank))"),
     ]),
     (10, "workflow-yaml", "Workflow YAML error (syntax, bad uses:, invalid expression)", [
