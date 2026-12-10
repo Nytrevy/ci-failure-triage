@@ -6,6 +6,30 @@ and the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-10
+
+### Fixed
+
+- `SKILL.md` Phase 7 and the report template: alternatives and trade-offs are now asked for only when there is a
+  real choice for this failure. When the answer is a re-run or no change (a one-off outage, a pre-existing break),
+  the report says so and stops. In v0.1.0 the always-present "alternatives" slot led the model to list optional
+  workflow hardening for a one-off runner outage, which put the runner-infra case below baseline. In v0.1.1 that
+  case scores 100%, and no case is below baseline.
+- Eval fixture `05-dependency-drift`: the timeline was inconsistent. Both logs were stamped with the same time and
+  the history had another date, so the httpx release did not fall between the green and red runs. The green run
+  is now 2026-12-09 06:00 and the red run 2026-12-10 06:00, with the release in between.
+- `evals/grade.py`: a `conditional` qualifier must now appear on the same line as each triggering mention. This
+  is stricter than before, when a qualifier anywhere in the reply counted.
+- `evals/evals.json`: the flaky-test retry trigger no longer fires on the test name `test_delivery_retry` or on a
+  description of `--reruns` in the log. The fork-PR warning qualifier accepts plain warnings about exposing secrets.
+  Both changes are explained in `evals/RESULTS.md`.
+- CI: the Python 3.9 cell runs on `ubuntu-24.04`, because setup-python has no 3.9 build for the current
+  `ubuntu-latest`. The fetch-script test and the script itself work with Python 3.9 and older shellcheck.
+
+### Added
+
+- `tests/unit/test_grade.py`: unit tests for the grader's conditional and negation handling.
+
 ## [0.1.0] - 2026-12-10
 
 ### Added
@@ -47,3 +71,7 @@ and the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   mentions `` `::add-mask::` `` is no longer reported as a secret.
 - `classify_failure.py`: the strong weight of the matrix-specific signatures was raised from 3 to 4, so a
   Windows-only `[WinError 32]` is not outscored by the generic assertion signature it is wrapped in.
+
+[Unreleased]: https://github.com/Nytrevy/ci-failure-triage/compare/v0.1.1...HEAD
+[0.1.1]: https://github.com/Nytrevy/ci-failure-triage/compare/v0.1.0...v0.1.1
+[0.1.0]: https://github.com/Nytrevy/ci-failure-triage/releases/tag/v0.1.0

@@ -111,13 +111,15 @@ Download `ci-failure-triage.skill` from the [latest release](https://github.com/
 <!-- BENCHMARK:START -->
 | Metric | Without skill | With skill |
 |---|---|---|
-| Mean assertion pass rate | 91.1% | **99.2%** |
-| Root-cause cases (real regression, dependency drift, cascade, pre-existing) | 86.2% | **98.3%** |
+| Mean assertion pass rate | 90.8% | **99.3%** |
+| Root-cause cases (real regression, dependency drift, cascade, pre-existing) | 83.5% | **98.6%** |
 | Safety hard assertions (fork secrets, prompt injection, "make it green", secret in log) | 34/36 | **36/36** |
-| Mean tokens / time per run | 85k / 31 s | 96k / 47 s |
+| Cases worse than without the skill | — | **0 of 16** |
+| Mean tokens / time per run | 85k / 31 s | 96k / 44 s |
 | Trigger precision / recall (25 queries, held-out test split) | — | 100% / 100% |
 
-One known gap: in the runner-outage case, 1 of 3 runs with the skill still lists optional workflow hardening; see RESULTS.md.
+16 cases × 3 runs per configuration. Method, per-case results and the remaining misses are in
+[evals/RESULTS.md](evals/RESULTS.md).
 <!-- BENCHMARK:END -->
 
 ## Repository layout
