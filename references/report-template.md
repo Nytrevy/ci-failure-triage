@@ -9,7 +9,7 @@ short: the user should be able to act on it in under a minute.
 **Category:** <taxonomy class> · **Confidence:** High|Medium|Low
 **Root cause:** <2–4 sentences, with evidence>
 **Evidence:** job/step, log line range, run IDs, flaky-history numbers
-**Proposed fix:** <smallest change> (+ alternatives and trade-offs)
+**Proposed fix:** <smallest change> (+ alternatives and trade-offs, only if there is a real choice)
 **Not verified:** <anything that could not be checked, and why>
 **Next step:** <one concrete action, asks permission if it mutates anything>
 ```
@@ -30,8 +30,10 @@ short: the user should be able to act on it in under a minute.
 - **Evidence:** cite `job › step, lines N–M` of the saved log, run ids, SHAs, and counts
   from history ("failed 3/12 runs on 3 unrelated branches"). Quote at most ~5 log lines,
   redacted with `scripts/redact.py`.
-- **Proposed fix:** the smallest correct change, as a diff or exact command. Then
-  alternatives with their risk. Anything that weakens the gate (skip, xfail,
+- **Proposed fix:** the smallest correct change, as a diff or exact command. Add
+  alternatives with their risk only when there is a real choice for this failure. For a
+  one-off outage the fix is a re-run: write "No code or workflow change" and do not list
+  retries, caching or bigger runners unless the failure recurs or the user asks. Anything that weakens the gate (skip, xfail,
   continue-on-error, lower threshold) appears only if the user asked, labelled
   **Workaround**, with the risk and a follow-up.
 - **Not verified:** everything you could not check (no gh access, logs expired, history

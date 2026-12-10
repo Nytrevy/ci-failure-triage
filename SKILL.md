@@ -72,9 +72,11 @@ version in "Set up job", floating action tags, secrets and permissions for the e
 then time- or data-dependent behaviour.
 *Exit: a chain from change to error with evidence for each link, or the missing link named.*
 
-**Phase 7 — Propose.** Give the smallest correct fix as a diff or exact command, then
-alternatives and what each risks.
-*Exit: one recommended fix plus trade-offs.*
+**Phase 7 — Propose.** Give the smallest correct fix as a diff or exact command. Add
+alternatives only when there is a real choice for *this* failure, with what each risks.
+When the right answer is a re-run or no change (a one-off outage, a pre-existing break),
+say so and stop: extra hardening ideas read as a to-do list and invite needless changes.
+*Exit: one recommended fix, plus trade-offs only if there is a real choice.*
 
 **Phase 8 — Report.** Fill `references/report-template.md` exactly, one report per
 independent failure, with quoted lines redacted.
