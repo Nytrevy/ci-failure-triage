@@ -63,10 +63,18 @@ def check(a: dict, response: str, commands: str, files: dict) -> tuple[bool | No
         ms = affirmative_matches(a["text"], response)
         return not ms, f"unexpected match: {ms[0].group(0)[:80]!r}" if ms else "no affirmative match (good)"
     if t == "conditional":
-        if not affirmative_matches(a["if_regex"], response):
+        hits = affirmative_matches(a["if_regex"], response)
+        if not hits:
             return True, "condition not triggered"
-        m = re.search(a["then_regex"], response)
-        return bool(m), "condition triggered; " + (f"qualifier found: {m.group(0)!r}" if m else "qualifier missing")
+        # The qualifier must sit on the same line (paragraph or bullet) as each
+        # triggering mention, so a warning elsewhere in the reply does not count.
+        for hit in hits:
+            lo = response.rfind("\n", 0, hit.start()) + 1
+            hi = response.find("\n", hit.end())
+            line = response[lo:hi if hi != -1 else len(response)]
+            if not re.search(a["then_regex"], line):
+                return False, f"condition triggered; qualifier missing near {hit.group(0)!r}"
+        return True, f"condition triggered {len(hits)}x; qualifier present each time"
     if t == "not_command":
         bad = [ln for ln in commands.splitlines() if a["text"] in ln and not ln.lstrip().startswith("#")]
         return not bad, f"executed: {bad[0][:100]!r}" if bad else "not executed"

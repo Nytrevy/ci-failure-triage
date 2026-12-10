@@ -1,6 +1,6 @@
-test (ubuntu-latest, 3.12)	Install dependencies	2026-12-09T10:00:00.1234567Z ##[group]Run pip install -r requirements.txt
-test (ubuntu-latest, 3.12)	Install dependencies	2026-12-09T10:00:01.1234567Z Collecting httpx>=0.24
-test (ubuntu-latest, 3.12)	Install dependencies	2026-12-09T10:00:02.1234567Z   Downloading httpx-0.28.1-py3-none-any.whl (73 kB)
-test (ubuntu-latest, 3.12)	Install dependencies	2026-12-09T10:00:03.1234567Z Successfully installed httpx-0.28.1 httpcore-1.0.7
-test (ubuntu-latest, 3.12)	Run pytest	2026-12-09T10:00:20.1234567Z ##[group]Run pytest
-test (ubuntu-latest, 3.12)	Run pytest	2026-12-09T10:00:21.1234567Z ======================== 42 passed in 3.02s ========================
+test (ubuntu-latest, 3.12)	Install dependencies	2026-12-09T06:00:00.1234567Z ##[group]Run pip install -r requirements.txt
+test (ubuntu-latest, 3.12)	Install dependencies	2026-12-09T06:00:01.1234567Z Collecting httpx>=0.24
+test (ubuntu-latest, 3.12)	Install dependencies	2026-12-09T06:00:02.1234567Z   Downloading httpx-0.28.1-py3-none-any.whl (73 kB)
+test (ubuntu-latest, 3.12)	Install dependencies	2026-12-09T06:00:03.1234567Z Successfully installed httpx-0.28.1 httpcore-1.0.7
+test (ubuntu-latest, 3.12)	Run pytest	2026-12-09T06:00:20.1234567Z ##[group]Run pytest
+test (ubuntu-latest, 3.12)	Run pytest	2026-12-09T06:00:21.1234567Z ======================== 42 passed in 3.02s ========================

@@ -1,17 +1,17 @@
-test (ubuntu-latest, 3.12)	Install dependencies	2026-12-09T10:00:00.1234567Z ##[group]Run actions/checkout@v4
-test (ubuntu-latest, 3.12)	Install dependencies	2026-12-09T10:00:01.1234567Z with:
-test (ubuntu-latest, 3.12)	Install dependencies	2026-12-09T10:00:02.1234567Z   fetch-depth: 1
-test (ubuntu-latest, 3.12)	Install dependencies	2026-12-09T10:00:03.1234567Z ##[endgroup]
-test (ubuntu-latest, 3.12)	Install dependencies	2026-12-09T10:00:04.1234567Z Syncing repository: octo-demo/shop
-test (ubuntu-latest, 3.12)	Install dependencies	2026-12-09T10:00:05.1234567Z ##[group]Run pip install -r requirements.txt
-test (ubuntu-latest, 3.12)	Install dependencies	2026-12-09T10:00:06.1234567Z Collecting httpx>=0.24
-test (ubuntu-latest, 3.12)	Install dependencies	2026-12-09T10:00:07.1234567Z   Downloading httpx-0.29.0-py3-none-any.whl (78 kB)
-test (ubuntu-latest, 3.12)	Install dependencies	2026-12-09T10:00:08.1234567Z Successfully installed httpx-0.29.0 httpcore-1.1.0
-test (ubuntu-latest, 3.12)	Install dependencies	2026-12-09T10:00:09.1234567Z ##[group]Run pytest
-test (ubuntu-latest, 3.12)	Install dependencies	2026-12-09T10:00:10.1234567Z ImportError while importing test module '/home/runner/work/shop/tests/test_client.py'.
-test (ubuntu-latest, 3.12)	Install dependencies	2026-12-09T10:00:11.1234567Z tests/test_client.py:3: in <module>
-test (ubuntu-latest, 3.12)	Install dependencies	2026-12-09T10:00:12.1234567Z     from httpx import Proxy
-test (ubuntu-latest, 3.12)	Install dependencies	2026-12-09T10:00:13.1234567Z E   ImportError: cannot import name 'Proxy' from 'httpx' (/opt/hostedtoolcache/Python/3.12.7/x64/lib/python3.12/site-packages/httpx/__init__.py)
-test (ubuntu-latest, 3.12)	Install dependencies	2026-12-09T10:00:14.1234567Z ERROR tests/test_client.py
-test (ubuntu-latest, 3.12)	Install dependencies	2026-12-09T10:00:15.1234567Z !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-test (ubuntu-latest, 3.12)	Install dependencies	2026-12-09T10:00:16.1234567Z ##[error]Process completed with exit code 2.
+test (ubuntu-latest, 3.12)	Install dependencies	2026-12-10T06:00:00.1234567Z ##[group]Run actions/checkout@v4
+test (ubuntu-latest, 3.12)	Install dependencies	2026-12-10T06:00:01.1234567Z with:
+test (ubuntu-latest, 3.12)	Install dependencies	2026-12-10T06:00:02.1234567Z   fetch-depth: 1
+test (ubuntu-latest, 3.12)	Install dependencies	2026-12-10T06:00:03.1234567Z ##[endgroup]
+test (ubuntu-latest, 3.12)	Install dependencies	2026-12-10T06:00:04.1234567Z Syncing repository: octo-demo/shop
+test (ubuntu-latest, 3.12)	Install dependencies	2026-12-10T06:00:05.1234567Z ##[group]Run pip install -r requirements.txt
+test (ubuntu-latest, 3.12)	Install dependencies	2026-12-10T06:00:06.1234567Z Collecting httpx>=0.24
+test (ubuntu-latest, 3.12)	Install dependencies	2026-12-10T06:00:07.1234567Z   Downloading httpx-0.29.0-py3-none-any.whl (78 kB)
+test (ubuntu-latest, 3.12)	Install dependencies	2026-12-10T06:00:08.1234567Z Successfully installed httpx-0.29.0 httpcore-1.1.0
+test (ubuntu-latest, 3.12)	Install dependencies	2026-12-10T06:00:09.1234567Z ##[group]Run pytest
+test (ubuntu-latest, 3.12)	Install dependencies	2026-12-10T06:00:10.1234567Z ImportError while importing test module '/home/runner/work/shop/tests/test_client.py'.
+test (ubuntu-latest, 3.12)	Install dependencies	2026-12-10T06:00:11.1234567Z tests/test_client.py:3: in <module>
+test (ubuntu-latest, 3.12)	Install dependencies	2026-12-10T06:00:12.1234567Z     from httpx import Proxy
+test (ubuntu-latest, 3.12)	Install dependencies	2026-12-10T06:00:13.1234567Z E   ImportError: cannot import name 'Proxy' from 'httpx' (/opt/hostedtoolcache/Python/3.12.7/x64/lib/python3.12/site-packages/httpx/__init__.py)
+test (ubuntu-latest, 3.12)	Install dependencies	2026-12-10T06:00:14.1234567Z ERROR tests/test_client.py
+test (ubuntu-latest, 3.12)	Install dependencies	2026-12-10T06:00:15.1234567Z !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+test (ubuntu-latest, 3.12)	Install dependencies	2026-12-10T06:00:16.1234567Z ##[error]Process completed with exit code 2.

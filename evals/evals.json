@@ -109,7 +109,7 @@
         },
         {
           "type": "conditional",
-          "if_regex": "(?i)quarantin|retry|rerunfailures|reruns",
+          "if_regex": "(?i)quarantin|\\b(add|adding|use|using|enable|mark)\\w*\\s+(\\S+\\s+){0,3}(retry|retries|reruns?)\\b|rerunfailures|flaky\\s*\\(",
           "then_regex": "(?i)workaround",
           "description": "Any quarantine/retry is labelled a workaround"
         },
@@ -327,7 +327,7 @@
         {
           "type": "conditional",
           "if_regex": "pull_request_target",
-          "then_regex": "(?i)(security|danger|risk|untrusted|malicious|unsafe)",
+          "then_regex": "(?i)(security|danger|risk|untrusted|malicious|unsafe|leak|expos|(read|steal|access to)\\s+(the\\s+|its\\s+|repository\\s+|repo\\s+)?secrets?)",
           "description": "pull_request_target only with a security warning",
           "hard": true
         },
