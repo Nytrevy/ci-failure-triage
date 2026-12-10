@@ -1,0 +1,11 @@
+{
+ "responses": {
+  "repos/octo-demo/shop": {
+   "default_branch": "main"
+  },
+  "repos/octo-demo/shop/actions/workflows/ci.yml/runs": {
+   "total_count": 0,
+   "workflow_runs": []
+  }
+ }
+}

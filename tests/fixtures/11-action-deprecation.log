@@ -1,0 +1,7 @@
+upload	Upload artifact	2026-12-09T10:00:00.1234567Z ##[group]Run actions/checkout@v4
+upload	Upload artifact	2026-12-09T10:00:01.1234567Z with:
+upload	Upload artifact	2026-12-09T10:00:02.1234567Z   fetch-depth: 1
+upload	Upload artifact	2026-12-09T10:00:03.1234567Z ##[endgroup]
+upload	Upload artifact	2026-12-09T10:00:04.1234567Z Syncing repository: octo-demo/shop
+upload	Upload artifact	2026-12-09T10:00:05.1234567Z ##[group]Run actions/upload-artifact@v3
+upload	Upload artifact	2026-12-09T10:00:06.1234567Z ##[error]This request has been automatically failed because it uses a deprecated version of `actions/upload-artifact: v3`. Learn more: https://github.blog/changelog/2024-04-16-deprecation-notice-v3-of-the-artifact-actions/

@@ -1,0 +1,16 @@
+build	Run cargo build --locked	2026-12-09T10:00:00.1234567Z ##[group]Run actions/checkout@v4
+build	Run cargo build --locked	2026-12-09T10:00:01.1234567Z with:
+build	Run cargo build --locked	2026-12-09T10:00:02.1234567Z   fetch-depth: 1
+build	Run cargo build --locked	2026-12-09T10:00:03.1234567Z ##[endgroup]
+build	Run cargo build --locked	2026-12-09T10:00:04.1234567Z Syncing repository: octo-demo/shop
+build	Run cargo build --locked	2026-12-09T10:00:05.1234567Z ##[group]Run cargo build --locked
+build	Run cargo build --locked	2026-12-09T10:00:06.1234567Z    Compiling shop-core v0.4.0 (/home/runner/work/shop/shop/core)
+build	Run cargo build --locked	2026-12-09T10:00:07.1234567Z error[E0425]: cannot find value `discount_rate` in this scope
+build	Run cargo build --locked	2026-12-09T10:00:08.1234567Z   --> core/src/pricing.rs:27:18
+build	Run cargo build --locked	2026-12-09T10:00:09.1234567Z    |
+build	Run cargo build --locked	2026-12-09T10:00:10.1234567Z 27 |     let total = discount_rate * subtotal;
+build	Run cargo build --locked	2026-12-09T10:00:11.1234567Z    |                 ^^^^^^^^^^^^^ not found in this scope
+build	Run cargo build --locked	2026-12-09T10:00:12.1234567Z error[E0308]: mismatched types
+build	Run cargo build --locked	2026-12-09T10:00:13.1234567Z   --> core/src/pricing.rs:31:5
+build	Run cargo build --locked	2026-12-09T10:00:14.1234567Z error: could not compile `shop-core` (lib) due to 2 previous errors
+build	Run cargo build --locked	2026-12-09T10:00:15.1234567Z ##[error]Process completed with exit code 101.

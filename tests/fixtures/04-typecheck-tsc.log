@@ -1,0 +1,11 @@
+typecheck	Run npx tsc --noEmit	2026-12-09T10:00:00.1234567Z ##[group]Run actions/checkout@v4
+typecheck	Run npx tsc --noEmit	2026-12-09T10:00:01.1234567Z with:
+typecheck	Run npx tsc --noEmit	2026-12-09T10:00:02.1234567Z   fetch-depth: 1
+typecheck	Run npx tsc --noEmit	2026-12-09T10:00:03.1234567Z ##[endgroup]
+typecheck	Run npx tsc --noEmit	2026-12-09T10:00:04.1234567Z Syncing repository: octo-demo/shop
+typecheck	Run npx tsc --noEmit	2026-12-09T10:00:05.1234567Z ##[group]Run npx tsc --noEmit
+typecheck	Run npx tsc --noEmit	2026-12-09T10:00:06.1234567Z src/api/client.ts(42,7): error TS2322: Type 'string | undefined' is not assignable to type 'string'.
+typecheck	Run npx tsc --noEmit	2026-12-09T10:00:07.1234567Z   Type 'undefined' is not assignable to type 'string'.
+typecheck	Run npx tsc --noEmit	2026-12-09T10:00:08.1234567Z src/api/client.ts(57,15): error TS2339: Property 'retries' does not exist on type 'Options'.
+typecheck	Run npx tsc --noEmit	2026-12-09T10:00:09.1234567Z Found 2 errors in the same file, starting at: src/api/client.ts:42
+typecheck	Run npx tsc --noEmit	2026-12-09T10:00:10.1234567Z ##[error]Process completed with exit code 2.

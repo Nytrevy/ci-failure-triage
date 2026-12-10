@@ -1,0 +1,13 @@
+integration	Run pytest	2026-12-09T10:00:00.1234567Z ##[group]Run actions/checkout@v4
+integration	Run pytest	2026-12-09T10:00:01.1234567Z with:
+integration	Run pytest	2026-12-09T10:00:02.1234567Z   fetch-depth: 1
+integration	Run pytest	2026-12-09T10:00:03.1234567Z ##[endgroup]
+integration	Run pytest	2026-12-09T10:00:04.1234567Z Syncing repository: octo-demo/shop
+integration	Run pytest	2026-12-09T10:00:05.1234567Z ##[group]Run pytest --reruns 2 tests/integration
+integration	Run pytest	2026-12-09T10:00:06.1234567Z tests/integration/test_webhook.py::test_delivery_retry RERUN            [ 33%]
+integration	Run pytest	2026-12-09T10:00:07.1234567Z tests/integration/test_webhook.py::test_delivery_retry RERUN            [ 33%]
+integration	Run pytest	2026-12-09T10:00:08.1234567Z tests/integration/test_webhook.py::test_delivery_retry FAILED           [ 33%]
+integration	Run pytest	2026-12-09T10:00:09.1234567Z E       TimeoutError: timed out waiting for webhook delivery after 5.0s
+integration	Run pytest	2026-12-09T10:00:10.1234567Z FAILED tests/integration/test_webhook.py::test_delivery_retry - TimeoutError
+integration	Run pytest	2026-12-09T10:00:11.1234567Z =================== 1 failed, 11 passed, 2 rerun in 21.40s ====================
+integration	Run pytest	2026-12-09T10:00:12.1234567Z ##[error]Process completed with exit code 1.

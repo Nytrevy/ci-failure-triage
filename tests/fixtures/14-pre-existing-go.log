@@ -1,0 +1,12 @@
+test	Run go test ./...	2026-12-09T10:00:00.1234567Z ##[group]Run actions/checkout@v4
+test	Run go test ./...	2026-12-09T10:00:01.1234567Z with:
+test	Run go test ./...	2026-12-09T10:00:02.1234567Z   fetch-depth: 1
+test	Run go test ./...	2026-12-09T10:00:03.1234567Z ##[endgroup]
+test	Run go test ./...	2026-12-09T10:00:04.1234567Z Syncing repository: octo-demo/shop
+test	Run go test ./...	2026-12-09T10:00:05.1234567Z ##[group]Run go test ./...
+test	Run go test ./...	2026-12-09T10:00:06.1234567Z --- FAIL: TestInvoiceRounding (0.00s)
+test	Run go test ./...	2026-12-09T10:00:07.1234567Z     invoice_test.go:58: got 10.01, want 10.00
+test	Run go test ./...	2026-12-09T10:00:08.1234567Z FAIL
+test	Run go test ./...	2026-12-09T10:00:09.1234567Z FAIL	github.com/octo-demo/shop/billing	0.012s
+test	Run go test ./...	2026-12-09T10:00:10.1234567Z ok  	github.com/octo-demo/shop/cart	0.020s
+test	Run go test ./...	2026-12-09T10:00:11.1234567Z ##[error]Process completed with exit code 1.

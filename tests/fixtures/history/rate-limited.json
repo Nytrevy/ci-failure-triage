@@ -1,0 +1,11 @@
+{
+ "responses": {
+  "repos/octo-demo/shop": {
+   "default_branch": "main"
+  },
+  "repos/octo-demo/shop/actions/workflows/ci.yml/runs": {
+   "message": "API rate limit exceeded for installation ID 1234.",
+   "documentation_url": "https://docs.github.com/rest/overview/resources-in-the-rest-api#rate-limiting"
+  }
+ }
+}

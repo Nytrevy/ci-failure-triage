@@ -1,0 +1,13 @@
+2026-12-09T10:00:00.1234567Z ##[group]Run actions/checkout@v4
+2026-12-09T10:00:01.1234567Z with:
+2026-12-09T10:00:02.1234567Z   fetch-depth: 1
+2026-12-09T10:00:03.1234567Z ##[endgroup]
+2026-12-09T10:00:04.1234567Z Syncing repository: octo-demo/shop
+2026-12-09T10:00:05.1234567Z ##[group]Run npx jest
+2026-12-09T10:00:06.1234567Z [1m[31mFAIL[39m[22m src/__tests__/price.test.ts
+2026-12-09T10:00:07.1234567Z   [1m● [22mprice › applies coupon
+2026-12-09T10:00:08.1234567Z     [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m)[22m
+2026-12-09T10:00:09.1234567Z     Expected: [32m90[39m
+2026-12-09T10:00:10.1234567Z     Received: [31m100[39m
+2026-12-09T10:00:11.1234567Z [1mTests:[22m       [1m[31m1 failed[39m[22m, 24 passed, 25 total
+2026-12-09T10:00:12.1234567Z ##[error]Process completed with exit code 1.

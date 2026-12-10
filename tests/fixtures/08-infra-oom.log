@@ -1,0 +1,13 @@
+test	Run npm test	2026-12-09T10:00:00.1234567Z ##[group]Run actions/checkout@v4
+test	Run npm test	2026-12-09T10:00:01.1234567Z with:
+test	Run npm test	2026-12-09T10:00:02.1234567Z   fetch-depth: 1
+test	Run npm test	2026-12-09T10:00:03.1234567Z ##[endgroup]
+test	Run npm test	2026-12-09T10:00:04.1234567Z Syncing repository: octo-demo/shop
+test	Run npm test	2026-12-09T10:00:05.1234567Z ##[group]Run npm test
+test	Run npm test	2026-12-09T10:00:06.1234567Z > shop@1.0.0 test
+test	Run npm test	2026-12-09T10:00:07.1234567Z > jest --runInBand
+test	Run npm test	2026-12-09T10:00:08.1234567Z <--- Last few GCs --->
+test	Run npm test	2026-12-09T10:00:09.1234567Z FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memory
+test	Run npm test	2026-12-09T10:00:10.1234567Z  1: 0xb7a940 node::Abort() [node]
+test	Run npm test	2026-12-09T10:00:11.1234567Z ##[error]The runner has received a shutdown signal. This can happen when the runner service is stopped, or a manually started runner is canceled.
+test	Run npm test	2026-12-09T10:00:12.1234567Z ##[error]Process completed with exit code 134.

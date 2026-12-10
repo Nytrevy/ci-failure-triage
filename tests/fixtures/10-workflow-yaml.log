@@ -1,0 +1,2 @@
+2026-12-09T10:00:00.1234567Z Invalid workflow file: .github/workflows/ci.yml#L23
+2026-12-09T10:00:01.1234567Z The workflow is not valid. .github/workflows/ci.yml (Line: 23, Col: 14): Unrecognized named-value: 'secret'. Located at position 1 within expression: secret.NPM_TOKEN

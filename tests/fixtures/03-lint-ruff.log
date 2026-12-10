@@ -1,0 +1,11 @@
+lint	Run ruff check .	2026-12-09T10:00:00.1234567Z ##[group]Run actions/checkout@v4
+lint	Run ruff check .	2026-12-09T10:00:01.1234567Z with:
+lint	Run ruff check .	2026-12-09T10:00:02.1234567Z   fetch-depth: 1
+lint	Run ruff check .	2026-12-09T10:00:03.1234567Z ##[endgroup]
+lint	Run ruff check .	2026-12-09T10:00:04.1234567Z Syncing repository: octo-demo/shop
+lint	Run ruff check .	2026-12-09T10:00:05.1234567Z ##[group]Run ruff check .
+lint	Run ruff check .	2026-12-09T10:00:06.1234567Z src/shop/cart.py:3:1: F401 [*] `typing.Optional` imported but unused
+lint	Run ruff check .	2026-12-09T10:00:07.1234567Z src/shop/orders.py:88:89: E501 Line too long (104 > 88)
+lint	Run ruff check .	2026-12-09T10:00:08.1234567Z Found 2 errors.
+lint	Run ruff check .	2026-12-09T10:00:09.1234567Z [*] 1 fixable with the `--fix` option.
+lint	Run ruff check .	2026-12-09T10:00:10.1234567Z ##[error]Process completed with exit code 1.

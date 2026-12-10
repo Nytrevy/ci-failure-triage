@@ -1,0 +1,12 @@
+build	Run mvn -B verify	2026-12-09T10:00:00.1234567Z ##[group]Run actions/checkout@v4
+build	Run mvn -B verify	2026-12-09T10:00:01.1234567Z with:
+build	Run mvn -B verify	2026-12-09T10:00:02.1234567Z   fetch-depth: 1
+build	Run mvn -B verify	2026-12-09T10:00:03.1234567Z ##[endgroup]
+build	Run mvn -B verify	2026-12-09T10:00:04.1234567Z Syncing repository: octo-demo/shop
+build	Run mvn -B verify	2026-12-09T10:00:05.1234567Z ##[group]Run mvn -B verify
+build	Run mvn -B verify	2026-12-09T10:00:06.1234567Z [INFO] Compiling 38 source files to /home/runner/work/shop/target/classes
+build	Run mvn -B verify	2026-12-09T10:00:07.1234567Z [ERROR] COMPILATION ERROR : 
+build	Run mvn -B verify	2026-12-09T10:00:08.1234567Z [ERROR] /home/runner/work/shop/src/main/java/demo/Cart.java:[27,16] cannot find symbol
+build	Run mvn -B verify	2026-12-09T10:00:09.1234567Z [ERROR]   symbol:   method discountRate()
+build	Run mvn -B verify	2026-12-09T10:00:10.1234567Z [INFO] BUILD FAILURE
+build	Run mvn -B verify	2026-12-09T10:00:11.1234567Z ##[error]Process completed with exit code 1.

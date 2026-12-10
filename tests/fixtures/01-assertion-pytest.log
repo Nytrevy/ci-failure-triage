@@ -1,0 +1,28 @@
+test (ubuntu-latest, 3.12)	Run pytest	2026-12-09T10:00:00.1234567Z ##[group]Run actions/checkout@v4
+test (ubuntu-latest, 3.12)	Run pytest	2026-12-09T10:00:01.1234567Z with:
+test (ubuntu-latest, 3.12)	Run pytest	2026-12-09T10:00:02.1234567Z   fetch-depth: 1
+test (ubuntu-latest, 3.12)	Run pytest	2026-12-09T10:00:03.1234567Z ##[endgroup]
+test (ubuntu-latest, 3.12)	Run pytest	2026-12-09T10:00:04.1234567Z Syncing repository: octo-demo/shop
+test (ubuntu-latest, 3.12)	Run pytest	2026-12-09T10:00:05.1234567Z ##[group]Run pytest -v
+test (ubuntu-latest, 3.12)	Run pytest	2026-12-09T10:00:06.1234567Z ============================= test session starts ==============================
+test (ubuntu-latest, 3.12)	Run pytest	2026-12-09T10:00:07.1234567Z platform linux -- Python 3.12.7, pytest-8.3.3
+test (ubuntu-latest, 3.12)	Run pytest	2026-12-09T10:00:08.1234567Z collected 42 items
+test (ubuntu-latest, 3.12)	Run pytest	2026-12-09T10:00:09.1234567Z tests/test_cart.py::test_add_item PASSED                                [  2%]
+test (ubuntu-latest, 3.12)	Run pytest	2026-12-09T10:00:10.1234567Z tests/test_cart.py::test_total_with_discount FAILED                     [  4%]
+test (ubuntu-latest, 3.12)	Run pytest	2026-12-09T10:00:11.1234567Z tests/test_cart.py::test_remove_item PASSED                             [  7%]
+test (ubuntu-latest, 3.12)	Run pytest	2026-12-09T10:00:12.1234567Z tests/test_orders.py::test_order_summary FAILED                         [ 10%]
+test (ubuntu-latest, 3.12)	Run pytest	2026-12-09T10:00:13.1234567Z =================================== FAILURES ===================================
+test (ubuntu-latest, 3.12)	Run pytest	2026-12-09T10:00:14.1234567Z ___________________________ test_total_with_discount ___________________________
+test (ubuntu-latest, 3.12)	Run pytest	2026-12-09T10:00:15.1234567Z     def test_total_with_discount():
+test (ubuntu-latest, 3.12)	Run pytest	2026-12-09T10:00:16.1234567Z         cart = Cart([Item('book', 20.0)])
+test (ubuntu-latest, 3.12)	Run pytest	2026-12-09T10:00:17.1234567Z >       assert cart.total(discount=0.1) == 18.0
+test (ubuntu-latest, 3.12)	Run pytest	2026-12-09T10:00:18.1234567Z E       assert 22.0 == 18.0
+test (ubuntu-latest, 3.12)	Run pytest	2026-12-09T10:00:19.1234567Z E        +  where 22.0 = <bound method Cart.total>(discount=0.1)
+test (ubuntu-latest, 3.12)	Run pytest	2026-12-09T10:00:20.1234567Z src/shop/cart.py:41: AssertionError
+test (ubuntu-latest, 3.12)	Run pytest	2026-12-09T10:00:21.1234567Z _____________________________ test_order_summary ______________________________
+test (ubuntu-latest, 3.12)	Run pytest	2026-12-09T10:00:22.1234567Z E       AssertionError: summary total mismatch: 22.0 != 18.0
+test (ubuntu-latest, 3.12)	Run pytest	2026-12-09T10:00:23.1234567Z =========================== short test summary info ============================
+test (ubuntu-latest, 3.12)	Run pytest	2026-12-09T10:00:24.1234567Z FAILED tests/test_cart.py::test_total_with_discount - assert 22.0 == 18.0
+test (ubuntu-latest, 3.12)	Run pytest	2026-12-09T10:00:25.1234567Z FAILED tests/test_orders.py::test_order_summary - AssertionError: summary total mismatch
+test (ubuntu-latest, 3.12)	Run pytest	2026-12-09T10:00:26.1234567Z ========================= 2 failed, 40 passed in 3.21s =========================
+test (ubuntu-latest, 3.12)	Run pytest	2026-12-09T10:00:27.1234567Z ##[error]Process completed with exit code 1.

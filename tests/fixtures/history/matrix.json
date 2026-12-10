@@ -1,0 +1,85 @@
+{
+ "responses": {
+  "repos/octo-demo/shop": {
+   "default_branch": "main"
+  },
+  "repos/octo-demo/shop/actions/workflows/ci.yml/runs": {
+   "workflow_runs": [
+    {
+     "id": 501,
+     "head_sha": "1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b",
+     "head_branch": "feature/cart",
+     "event": "pull_request",
+     "status": "completed",
+     "conclusion": "failure",
+     "run_attempt": 1,
+     "created_at": "2026-12-09T10:00:00Z",
+     "pull_requests": [
+      {
+       "number": 482
+      }
+     ]
+    },
+    {
+     "id": 502,
+     "head_sha": "e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1",
+     "head_branch": "main",
+     "event": "push",
+     "status": "completed",
+     "conclusion": "success",
+     "run_attempt": 1,
+     "created_at": "2026-12-08T10:00:00Z",
+     "pull_requests": []
+    }
+   ]
+  },
+  "repos/octo-demo/shop/actions/runs/501/jobs": {
+   "jobs": [
+    {
+     "id": 5010,
+     "name": "test (ubuntu-latest, 3.12)",
+     "conclusion": "success"
+    },
+    {
+     "id": 5011,
+     "name": "test (ubuntu-latest, 3.13)",
+     "conclusion": "success"
+    },
+    {
+     "id": 5012,
+     "name": "test (windows-latest, 3.12)",
+     "conclusion": "success"
+    },
+    {
+     "id": 5013,
+     "name": "test (windows-latest, 3.13)",
+     "conclusion": "failure"
+    }
+   ]
+  },
+  "repos/octo-demo/shop/actions/runs/502/jobs": {
+   "jobs": [
+    {
+     "id": 5020,
+     "name": "test (ubuntu-latest, 3.12)",
+     "conclusion": "success"
+    },
+    {
+     "id": 5021,
+     "name": "test (ubuntu-latest, 3.13)",
+     "conclusion": "success"
+    },
+    {
+     "id": 5022,
+     "name": "test (windows-latest, 3.12)",
+     "conclusion": "success"
+    },
+    {
+     "id": 5023,
+     "name": "test (windows-latest, 3.13)",
+     "conclusion": "success"
+    }
+   ]
+  }
+ }
+}

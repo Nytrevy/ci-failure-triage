@@ -1,0 +1,10 @@
+build	Run pnpm install --frozen-lockfile	2026-12-09T10:00:00.1234567Z ##[group]Run actions/checkout@v4
+build	Run pnpm install --frozen-lockfile	2026-12-09T10:00:01.1234567Z with:
+build	Run pnpm install --frozen-lockfile	2026-12-09T10:00:02.1234567Z   fetch-depth: 1
+build	Run pnpm install --frozen-lockfile	2026-12-09T10:00:03.1234567Z ##[endgroup]
+build	Run pnpm install --frozen-lockfile	2026-12-09T10:00:04.1234567Z Syncing repository: octo-demo/shop
+build	Run pnpm install --frozen-lockfile	2026-12-09T10:00:05.1234567Z ##[group]Run pnpm install --frozen-lockfile
+build	Run pnpm install --frozen-lockfile	2026-12-09T10:00:06.1234567Z Lockfile is up to date, resolution step is skipped
+build	Run pnpm install --frozen-lockfile	2026-12-09T10:00:07.1234567Z  ERR_PNPM_OUTDATED_LOCKFILE  Cannot install with "frozen-lockfile" because pnpm-lock.yaml is not up to date with package.json
+build	Run pnpm install --frozen-lockfile	2026-12-09T10:00:08.1234567Z Note that in CI environments this setting is true by default.
+build	Run pnpm install --frozen-lockfile	2026-12-09T10:00:09.1234567Z ##[error]Process completed with exit code 1.

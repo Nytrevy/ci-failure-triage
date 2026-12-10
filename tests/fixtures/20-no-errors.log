@@ -1,0 +1,9 @@
+build	Run make	2026-12-09T10:00:00.1234567Z ##[group]Run actions/checkout@v4
+build	Run make	2026-12-09T10:00:01.1234567Z with:
+build	Run make	2026-12-09T10:00:02.1234567Z   fetch-depth: 1
+build	Run make	2026-12-09T10:00:03.1234567Z ##[endgroup]
+build	Run make	2026-12-09T10:00:04.1234567Z Syncing repository: octo-demo/shop
+build	Run make	2026-12-09T10:00:05.1234567Z ##[group]Run make
+build	Run make	2026-12-09T10:00:06.1234567Z gcc -O2 -o app main.c
+build	Run make	2026-12-09T10:00:07.1234567Z Build ok
+build	Run make	2026-12-09T10:00:08.1234567Z ##[endgroup]

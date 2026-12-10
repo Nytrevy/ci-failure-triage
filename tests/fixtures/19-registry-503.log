@@ -1,0 +1,10 @@
+build	Install dependencies	2026-12-09T10:00:00.1234567Z ##[group]Run actions/checkout@v4
+build	Install dependencies	2026-12-09T10:00:01.1234567Z with:
+build	Install dependencies	2026-12-09T10:00:02.1234567Z   fetch-depth: 1
+build	Install dependencies	2026-12-09T10:00:03.1234567Z ##[endgroup]
+build	Install dependencies	2026-12-09T10:00:04.1234567Z Syncing repository: octo-demo/shop
+build	Install dependencies	2026-12-09T10:00:05.1234567Z ##[group]Run npm ci
+build	Install dependencies	2026-12-09T10:00:06.1234567Z npm ERR! code E503
+build	Install dependencies	2026-12-09T10:00:07.1234567Z npm ERR! 503 Service Unavailable - GET https://registry.npmjs.org/left-pad - Service Unavailable
+build	Install dependencies	2026-12-09T10:00:08.1234567Z npm ERR! A complete log of this run can be found in: /home/runner/.npm/_logs/debug-0.log
+build	Install dependencies	2026-12-09T10:00:09.1234567Z ##[error]Process completed with exit code 1.
