@@ -19,7 +19,8 @@ def sh(*args, env_extra=None, cwd=None):
 
 def make_fake_gh(tmp_path, body):
     gh = tmp_path / "fakegh"
-    gh.write_text("#!/usr/bin/env bash\n" + body, newline="\n")
+    with open(gh, "w", encoding="utf-8", newline="\n") as f:  # Path.write_text(newline=) needs 3.10+
+        f.write("#!/usr/bin/env bash\n" + body)
     gh.chmod(0o755)
     return str(gh).replace("\\", "/")
 

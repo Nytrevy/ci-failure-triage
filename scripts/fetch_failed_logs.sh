@@ -90,7 +90,9 @@ if [ -z "$RUN_ID" ]; then
   else
     RUN_ID="$("$GH_BIN" run list "${repo_args[@]}" --branch "$BRANCH" --status failure --limit 1 \
       --json databaseId --jq '.[0].databaseId')" || die 3 "could not list runs for branch $BRANCH"
-    [ -n "$RUN_ID" ] && [ "$RUN_ID" != "null" ] || die 1 "no failed run found for branch $BRANCH"
+    if [ -z "$RUN_ID" ] || [ "$RUN_ID" = "null" ]; then
+      die 1 "no failed run found for branch $BRANCH"
+    fi
   fi
 fi
 
