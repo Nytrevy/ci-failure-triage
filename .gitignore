@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+dist/
+# generated on demand by evals/fixtures/08-huge-log/make_log.py (~30 MB)
+evals/fixtures/08-huge-log/run-*.log
