@@ -24,11 +24,18 @@ jobs:
         run: shellcheck scripts/fetch_failed_logs.sh
 
   test:
-    runs-on: ubuntu-latest
+    # setup-python ships no Python 3.9 build for the current ubuntu-latest image, so that cell runs on 24.04.
+    runs-on: ${{ matrix.os }}
     strategy:
       fail-fast: false
       matrix:
-        python-version: ["3.9", "3.12", "3.13"]
+        include:
+          - python-version: "3.9"
+            os: ubuntu-24.04
+          - python-version: "3.12"
+            os: ubuntu-latest
+          - python-version: "3.13"
+            os: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
